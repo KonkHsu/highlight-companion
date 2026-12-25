@@ -15,7 +15,7 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "esbuild": "^0.25.0",
-    "obsidian": "1.13.1",
+    "obsidian": "1.16.0",
     "tsx": "^4.0.0",
     "typescript": "^5.0.0",
     "@codemirror/state": "^6.5.0",
